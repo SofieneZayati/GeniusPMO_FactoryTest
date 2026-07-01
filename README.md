@@ -29,18 +29,8 @@ uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 
 Open http://127.0.0.1:8000/docs.
 
-## PostgreSQL Later
 
-When PostgreSQL is installed, copy `backend/.env.example` to `backend/.env` and
-set `DATABASE_URL`.
 
-Example:
-
-```env
-DATABASE_URL=postgresql+psycopg://postgres:postgres@127.0.0.1:5432/GeniusPMO_Factory
-```
-
-For now, leaving `DATABASE_URL` empty is fine.
 
 ## Architecture
 
